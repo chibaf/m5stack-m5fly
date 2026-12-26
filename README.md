@@ -8,3 +8,6 @@ https://github.com/m5stack/M5StampFly
 
 M5Fly-kanazawa/StampFly2024June  
 https://github.com/M5Fly-kanazawa/StampFly2024June
+
+StampFly  
+https://docs.m5stack.com/en/app/StampFly
